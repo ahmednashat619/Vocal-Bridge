@@ -147,4 +147,4 @@ from utils.srt_utils import SRTEntry, read_srt, write_srt
 #         "srt_path": output_path,
 #         "full_translated_text": full_diacritized_text,
 #         "entry_count": len(entries),
-    }
+#    }
